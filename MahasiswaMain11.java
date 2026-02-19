@@ -16,5 +16,8 @@ public class MahasiswaMain11 {
         mhs2.updateIPK(3.30);
         mhs2.tampilkanInformasi();
 
+        Mahasiswa11 mhsFarhan = new Mahasiswa11("Farhan Devandrasakti", "254107020113", 4.00, "TI-1D");
+        mhsFarhan.tampilkanInformasi();
+
     }
 }
